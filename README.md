@@ -39,5 +39,6 @@ Across compliance regimes, exploiting the executed-action label helps in the int
   <figcaption><b>Figure 2:</b> Compliance-aware learning on Scenario 1 (easy deterministic). The three panels report cumulative pseudo-regret under full, medium, and low compliance, respectively.</figcaption>
 </figure>
 
-We stress that these are deliberately simple learners. Notably, even this minimal use of the recommendation/execution interface is sufficient to shift learning outcomes: the interface carries information that principled algorithms could exploit. Designing such algorithms is exactly the research the benchmark is built to enable, and which would be hidden by a folded corrupted kernel.
+<br>
 
+Notably, even this minimal use of the recommendation/execution interface is sufficient to shift learning outcomes: the interface carries information that principled algorithms could exploit. Designing such algorithms is exactly the research the benchmark is built to enable, and which would be hidden by a folded corrupted kernel.
